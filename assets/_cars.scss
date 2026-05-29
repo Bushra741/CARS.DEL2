@@ -1,0 +1,266 @@
+@use "scss/variables" as *;
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body#car {
+    .backgroundimg img {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        object-fit: cover;
+        z-index: -1;
+        background-position: center;
+    }
+
+    .sidebar {
+
+        height: 100vh;
+        max-height: 100%;
+        overflow-y: scroll;
+        background: $background;
+        padding: 25px 20px;
+        border: 1px $light solid;
+        box-sizing: border-box;
+    }
+
+    .home {
+        cursor: pointer;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+
+    .arrow {
+        display: inline-block;
+        transition: 0.3s;
+    }
+
+    nav {
+        display: flex;
+        justify-content: flex-end;
+        padding: 10px 8%;
+        margin-right: 20px;
+        cursor: pointer;
+
+        .fav-icon {
+            img {
+                background-color: $light;
+                height: 15px;
+                border: 1px $light solid;
+                box-sizing: border-box;
+                border-radius: 6px;
+
+            }
+
+            :hover {
+                background-color: #f09090;
+            }
+        }
+    }
+
+    .sidenav {
+        margin-top: 40px;
+
+    }
+
+    nav ul li {
+        list-style: none;
+        display: inline-block;
+        margin-left: 40px;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        color: $light;
+
+    }
+
+    .sidebar a {
+        cursor: pointer;
+
+    }
+
+    a {
+        text-decoration: underline;
+        list-style-type: none;
+        cursor: pointer;
+        color: $light;
+
+        &:hover {
+            color: #9cace1;
+            font-style: italic;
+        }
+
+    }
+
+    .porsch h3 {
+        font-size: 14px;
+        letter-spacing: 2px;
+        margin-top: 10px;
+
+
+    }
+
+    .porsch {
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    .bild img {
+        width: 500px;
+        height: auto;
+        border-radius: 20px;
+        border: 2px solid $background;
+        box-sizing: border-box;
+
+    }
+
+    .logo {
+        display: block;
+        width: 50px;
+
+        img {
+            width: 100%;
+            height: auto;
+            padding: 20px;
+        }
+    }
+
+    .content img {
+        display: block;
+        margin: 0 auto;
+    }
+
+    .content .brand-name {
+        width: 90px;
+        margin: auto;
+        display: block;
+        margin-bottom: 30px;
+        font-size: large;
+        font-family: bold;
+    }
+   
+    .logo2 img {
+        width: 50px;
+        height: auto;
+        padding: 20px;
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    .all-in-one {
+        max-width: 500px;
+        max-height: 100px;
+    }
+
+    .main {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        padding: 40px;
+        margin-bottom: 20px;
+
+    }
+
+    h2 {
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+
+    .both {
+        padding: 10px;
+
+    }
+    .morepics {
+        display: flex;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .morepics img {
+
+        height: 270px;
+        max-width: auto;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 20px;
+        border: 2px solid #f09090;
+        box-sizing: border-box;
+    }
+
+    .Favcar img {
+        width: 20%;
+        height: 20%;
+        display: none;
+    }
+
+    .footer {
+
+        width: auto;
+        padding: 100px 15%;
+        color: $light;
+        display: flex;
+
+    }
+
+    .footer div {
+        text-align: center;
+        padding: 30px;
+    }
+
+    .rad2 {
+        flex-grow: 2;
+    }
+
+    .footer div h3 {
+        margin-bottom: 30px;
+        letter-spacing: 1px;
+    }
+
+    .rad1 a {
+        display: block;
+        text-decoration: none;
+    }
+
+    form input {
+        width: 400px;
+        height: 45px;
+        border-radius: 40px;
+        text-align: center;
+        margin-top: 20px;
+        margin-bottom: 10px;
+        outline: none;
+        border: none;
+    }
+
+    form button {
+        background-color: transparent;
+        border: 2px solid #f09090;
+        columns: $light;
+        padding: 10px 30px;
+        border-radius: 30px;
+        margin-top: 10px;
+        color: $light;
+    }
+
+    .icons {
+        font-size: 20px;
+        margin: 10px;
+        cursor: pointer;
+    }
+
+    .logorangerover img {
+        width: 90px;
+        height: auto;
+        padding: 20px;
+    }
+}

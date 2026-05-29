@@ -1,0 +1,196 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body#card .backgroundimg img {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  -o-object-fit: cover;
+     object-fit: cover;
+  z-index: -1;
+  background-position: center;
+}
+body#card .sidebar {
+  height: 100vh;
+  max-height: 100%;
+  overflow-y: scroll;
+  background: #531c1c;
+  padding: 25px 20px;
+  border: 1px #e4e4e4 solid;
+  box-sizing: border-box;
+}
+body#card .home {
+  cursor: pointer;
+}
+body#card .home:hover {
+  text-decoration: underline;
+}
+body#card .arrow {
+  display: inline-block;
+  transition: 0.3s;
+}
+body#card nav {
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px 8%;
+  margin-right: 20px;
+  cursor: pointer;
+}
+body#card nav .fav-icon img {
+  background-color: #e4e4e4;
+  height: 15px;
+  border: 1px #e4e4e4 solid;
+  box-sizing: border-box;
+  border-radius: 6px;
+}
+body#card nav .fav-icon :hover {
+  background-color: #f09090;
+}
+body#card .sidenav {
+  margin-top: 40px;
+}
+body#card nav ul li {
+  list-style: none;
+  display: inline-block;
+  margin-left: 40px;
+}
+body#card nav ul li a {
+  text-decoration: none;
+  color: #e4e4e4;
+}
+body#card .sidebar a {
+  cursor: pointer;
+}
+body#card a {
+  text-decoration: underline;
+  list-style-type: none;
+  cursor: pointer;
+  color: #e4e4e4;
+}
+body#card a:hover {
+  color: #9cace1;
+  font-style: italic;
+}
+body#card .porsch h3 {
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-top: 10px;
+}
+body#card .porsch {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+body#card .bild img {
+  width: 500px;
+  height: auto;
+  border-radius: 20px;
+  border: 2px solid #531c1c;
+  box-sizing: border-box;
+}
+body#card .logo img {
+  width: 50px;
+  height: auto;
+  padding: 20px;
+}
+body#card .logo2 img {
+  width: 50px;
+  height: auto;
+  padding: 20px;
+  display: flex;
+  justify-content: flex-end;
+}
+body#card .all-in-one {
+  max-width: 500px;
+  max-height: 100px;
+}
+body#card .main {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 40px;
+  margin-bottom: 20px;
+}
+body#card h2 {
+  padding: 20px;
+  margin-bottom: 20px;
+}
+body#card .both {
+  padding: 10px;
+}
+body#card .morepics {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+}
+body#card .morepics img {
+  height: 270px;
+  max-width: auto;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  border-radius: 20px;
+  border: 2px solid #f09090;
+  box-sizing: border-box;
+}
+body#card .Favcar img {
+  width: 20%;
+  height: 20%;
+  display: none;
+}
+body#card .footer {
+  width: auto;
+  padding: 100px 15%;
+  color: #e4e4e4;
+  display: flex;
+}
+body#card .footer div {
+  text-align: center;
+  padding: 30px;
+}
+body#card .rad2 {
+  flex-grow: 2;
+}
+body#card .footer div h3 {
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+body#card .rad1 a {
+  display: block;
+  text-decoration: none;
+}
+body#card form input {
+  width: 400px;
+  height: 45px;
+  border-radius: 40px;
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  outline: none;
+  border: none;
+}
+body#card form button {
+  background-color: transparent;
+  border: 2px solid #f09090;
+  -moz-columns: #e4e4e4;
+       columns: #e4e4e4;
+  padding: 10px 30px;
+  border-radius: 30px;
+  margin-top: 10px;
+  color: #e4e4e4;
+}
+body#card .icons {
+  font-size: 20px;
+  margin: 10px;
+  cursor: pointer;
+}
+body#card .logorangerover img {
+  width: 90px;
+  height: auto;
+  padding: 20px;
+}/*# sourceMappingURL=cars.css.map */
